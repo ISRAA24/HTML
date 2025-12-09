@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form</title>
+</head>
+<body>
+    <h1>PLEASE FILL THE BOXES BELOW</h1>
+    
+    <form action="#" method="POST">
+        <label for="full-name">Full Name</label>
+        <input type="text" id="full-name" name="fullName"><br><br>
+        
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="ex: myname@example.com"><br><br>
+        
+        <label for="phone">Recipient Phone Number</label>
+        <input type="tel" id="phone" name="recipientPhone"><br>
+        
+        <p>Preference</p>
+        <input type="radio" id="exchange" name="preference" value="exchange">
+        <label for="exchange">Exchange my current cylinder with a prefilled cylinder</label>
+        <br>
+        <input type="radio" id="pickup" name="preference" value="pickup">
+        <label for="pickup">Pick my cylinder, refill and return it to my location</label>
+        <br><br>
+        <label for="cylinder-size">My Cylinder Size is</label>
+        <select id="cylinder-size" name="cylinderSize">
+            <option value="">Select size</option>
+            <option value="5kg">5 kg</option>
+            <option value="10kg">10 kg</option>
+        </select>
+        <br><br>
+        <label for="quantity">Quantity Required</label>
+        <input type="number" id="quantity" name="quantity" min="1"><br><br>
+        
+        <label for="amount">AMOUNT DUE</label>
+        <input type="text" id="amount" name="amountDue" readonly><br><br>
+        
+        <label for="address">Delivery Address (Please include nearest landmarks)</label><br>
+        <textarea id="address" name="deliveryAddress" rows="5" cols="30"></textarea><br><br>
+        
+        <button type="submit">Place Order</button>
+    </form>
+</body>
+</html>
