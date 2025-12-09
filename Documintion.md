@@ -1,6 +1,6 @@
 ## 4. Projects Implementation (Task 01)
 
-### 🚀 Project 1: Gas Cylinder Order Form
+###  Project 1: Gas Cylinder Order Form
 
 **Objective:** To create a standard HTML form to collect customer information and order details for gas cylinder service. This project focuses on utilizing various input types and form elements.
 
@@ -27,7 +27,7 @@
 
 ---
 
-### 💼 Project 2: Curriculum Vitae (CV) - SK UMAR FARUK
+###  Project 2: Curriculum Vitae (CV) - SK UMAR FARUK
 
 **Objective:** To structure a professional resume using HTML tables for clear, organized data presentation, focusing on Educational Profile and Technical Skills.
 
