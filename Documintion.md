@@ -1,50 +1,158 @@
-## 4. Projects Implementation (Task 01)
-
-###  Project 1: Gas Cylinder Order Form
-
-**Objective:** To create a standard HTML form to collect customer information and order details for gas cylinder service. This project focuses on utilizing various input types and form elements.
-
-**Key HTML Elements Used:**
-
-| Element | Purpose |
-| :--- | :--- |
-| `<h1>` | Main heading for the form's title. |
-| `<form>` | The container for all form elements. |
-| `<label>` | Provides a descriptive title for an input element. |
-| `<input type="text">` | Used for **Full Name** and **AMOUNT DUE**. |
-| `<input type="email">` | Used for the **E-mail** field. |
-| `<input type="tel">` | Used for the **Recipient Phone Number**. |
-| `<input type="radio">` | Used for the **Preference** selection (allows only one choice). |
-| `<select>` and `<option>` | Used for the **Cylinder Size** dropdown list. |
-| `<input type="number">` | Used for the **Quantity Required** field. |
-| `<textarea>` | Used for the multi-line **Delivery Address**. |
-| `<button type="submit">` | The final button to **Place Order**. |
-
-**Form Design Highlights:**
-
-* The preference selection uses **Radio Buttons** to ensure the customer chooses exactly one service type (exchange or refill).
-* The **E-mail** field includes a `placeholder` to guide the user on the expected format.
+# HTML Summary
 
 ---
 
-###  Project 2: Curriculum Vitae (CV) - SK UMAR FARUK
+### What is HTML?
 
-**Objective:** To structure a professional resume using HTML tables for clear, organized data presentation, focusing on Educational Profile and Technical Skills.
+* HTML stands for **Hyper Text Markup Language**.
+* It describes the **structure of a web page**.
+* HTML consists of a series of **elements (tags)**.
 
-**Key HTML Elements Used:**
+### Why HTML?
 
-| Element | Purpose |
-| :--- | :--- |
-| `<h2>` | Used for section titles like **EDUCATIONAL PROFILE** and **TECHNICAL SKILLS**. |
-| `<p>` | Used for the **CAREER OBJECTIVE** text. |
-| `<table>` | The primary structure element for organizing tabular data. |
-| `<thead>` and `<tbody>` | Provides semantic grouping for table headers and body content, improving accessibility. |
-| `<tr>` | Defines a new **Table Row**. |
-| `<th>` | Defines a **Table Header** cell (e.g., Course, Category). |
-| `<td>` | Defines a **Table Data** cell (e.g., MCA, Windows 98). |
-| `<ul>` and `<li>` | Used for listing the **PROJECT EXPERIENCE**. |
+* To understand how the **frontend works**.
+* To build and test **APIs easily**.
+* To debug issues between **frontend & backend**.
 
-**Table Structure Details:**
+---
 
-* **Educational Profile Table:** This table has **5 columns** to neatly display the Course, Institution, Year of Passing, and Marks.
-* **Technical Skills Table:** This table has **2 columns** to clearly map each Skill **Category** (e.g., Programming Languages) to its **Details** (e.g., C, C++, J2EE).
+### HTML Elements & Basic Structure
+
+* HTML element = **start tag + content + end tag**.
+* Some elements have **no closing tag** like `<br>`, `<img>`.
+
+#### Basic HTML Structure
+
+```html
+<!DOCTYPE html>
+<html>
+  <head></head>
+  <body></body>
+</html>
+```
+
+* `<!DOCTYPE html>` → Defines HTML5 document
+* `<html>` → Root element
+* `<head>` → Metadata container
+* `<body>` → Visible page content
+
+---
+
+### Head Tag
+
+* Contains **metadata** about the document.
+
+#### Common Head Elements
+
+* `<title>` → Page title
+* `<meta>` → Character set, description, keywords, author, viewport
+
+---
+
+### Text & Content Elements
+
+* **Headings:** `<h1>` to `<h6>`
+* **Paragraph:** `<p>` (starts on a new line)
+
+---
+
+### Media Elements
+
+* `<img>` → Images
+* `<audio>` → Audio files
+* `<video>` → Video files
+
+---
+
+### Lists
+
+#### Types of Lists
+
+* **Unordered List:** `<ul>` → `<li>`
+* **Ordered List:** `<ol>` → `<li>`
+* **Description List:** `<dl>` → `<dt>` + `<dd>`
+
+---
+
+### Tables
+
+* `<table>` → Table container
+* `<tr>` → Table row
+* `<td>` → Table cell
+* `<th>` → Table header cell
+
+---
+
+###  Page Layout Elements
+
+#### Non-Semantic
+
+* `<div>` → Defines a division or section
+
+#### Semantic Elements
+
+* `<header>` → Introductory content
+* `<main>` → Main page content
+* `<footer>` → Footer section
+* `<nav>` → Navigation links
+* `<section>` → Section of content
+
+Semantic elements improve **readability & SEO**.
+
+---
+
+###  Links & Navigation
+
+* `<a>` → Anchor tag for hyperlinks
+* `href` → Link destination
+* `target` → Where to open the link
+
+---
+
+###  Forms
+
+#### Form Element
+
+* `<form>` → Container for user input
+
+#### Common Form Elements
+
+* `<input>`
+* `<label>`
+* `<select>` & `<option>`
+* `<textarea>`
+* `<datalist>`
+* `<button>`
+
+---
+
+### Input Types
+
+#### Basic Types
+
+* `text`, `password`, `submit`, `reset`, `color`
+
+#### Advanced Types
+
+* `email`, `file`, `number`, `range`, `search`
+* `tel`, `date`, `time`, `week`
+* `radio` → Select **one** option
+* `checkbox` → Select **multiple** options
+
+---
+
+### Input Attributes
+
+* `readonly` → Read-only field
+* `disabled` → Disabled field
+* `placeholder` → Hint text
+* `required` → Mandatory field
+
+---
+
+###  Form Attributes
+
+* `action` → Action on submit
+* `method` → HTTP method (`GET` / `POST`)
+
+---
